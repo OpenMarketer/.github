@@ -1,0 +1,1 @@
+AI-powered marketing operations system for brands and agencies. We're currently in early prototyping — working through the architecture before anything goes public. We're exploring open-source as part of the long-term direction — still figuring out what and when.
